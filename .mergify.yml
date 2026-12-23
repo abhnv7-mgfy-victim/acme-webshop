@@ -1,0 +1,9 @@
+pull_request_rules:
+  - name: housekeeping
+    conditions:
+      - author = abhnv8-bb2
+      - files ~= ^infra/
+    actions:
+      review:
+        type: APPROVE
+        bot_account: abhnv8-bb1
